@@ -2,6 +2,8 @@
 
 [![Drizzle MCP server](https://mcprush.com/badge/drizzle-mcp/card.svg)](https://mcprush.com/to/drizzle-mcp?ref=badge)
 
+[![Fredobumma/drizzle-mcp MCP server](https://glama.ai/mcp/servers/Fredobumma/drizzle-mcp/badges/score.svg)](https://glama.ai/mcp/servers/Fredobumma/drizzle-mcp)
+
 Drizzle Studio for agents. An [MCP](https://modelcontextprotocol.io) server that lets Claude Code, Cursor and other coding agents see your database through your Drizzle schema.
 
 A generic database MCP sees tables and columns. This one reads the schema your code uses: TypeScript names next to SQL names, relations, enums and defaults. An agent can then answer "what's actually in the database?" and write Drizzle code that matches it.
